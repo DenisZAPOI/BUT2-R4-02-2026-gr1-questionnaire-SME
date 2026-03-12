@@ -1,7 +1,5 @@
 package universite_Paris8.iut.qdev.tp2026.gr1.commons.dtos;
 
-import universite_Paris8.iut.qdev.tp2026.gr1.utils.enums.ThemeQuestion;
-
 import java.util.Objects;
 
 /**
@@ -14,7 +12,7 @@ public class QuestionDTO {
     private String intitule;
     private String bonneReponse;
     private int valeur;
-    private ThemeQuestion theme;
+    private ThemeQuestionDTO theme;
     private String explication;
     private String langue;
 
@@ -23,7 +21,7 @@ public class QuestionDTO {
     public QuestionDTO() {}
 
     public QuestionDTO(int idQuestionnaire, int idQuestion, String intitule,
-                       String bonneReponse, int valeur, ThemeQuestion theme,
+                       String bonneReponse, int valeur, ThemeQuestionDTO theme,
                        String explication, String langue) {
         this.idQuestionnaire = idQuestionnaire;
         this.idQuestion      = idQuestion;
@@ -52,8 +50,8 @@ public class QuestionDTO {
     public int getValeur() { return valeur; }
     public void setValeur(int valeur) { this.valeur = valeur; }
 
-    public ThemeQuestion getTheme() { return theme; }
-    public void setTheme(ThemeQuestion theme) { this.theme = theme; }
+    public ThemeQuestionDTO getTheme() { return theme; }
+    public void setTheme(ThemeQuestionDTO theme) { this.theme = theme; }
 
     public String getExplication() { return explication; }
     public void setExplication(String explication) { this.explication = explication; }
