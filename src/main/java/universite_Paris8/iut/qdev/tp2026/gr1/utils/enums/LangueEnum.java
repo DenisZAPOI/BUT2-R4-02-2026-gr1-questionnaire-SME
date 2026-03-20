@@ -4,7 +4,7 @@ package universite_Paris8.iut.qdev.tp2026.gr1.utils.enums;
  * Enumération des langues disponibles.
  * L'identifiant correspond au numéro de choix du joueur (1 à 5).
  */
-public enum Langue {
+public enum LangueEnum {
 
     FRANCAIS(1, "Français", "Fr"),
     ANGLAIS(2, "Anglais", "En"),
@@ -16,7 +16,7 @@ public enum Langue {
     private final String libelleLong;
     private final String libelleCourt;
 
-    Langue(int identifiant, String libelleLong, String libelleCourt) {
+    LangueEnum(int identifiant, String libelleLong, String libelleCourt) {
         this.identifiant = identifiant;
         this.libelleLong = libelleLong;
         this.libelleCourt = libelleCourt;
@@ -41,8 +41,8 @@ public enum Langue {
      * @return la Langue correspondante
      * @throws IllegalArgumentException si l'identifiant est invalide
      */
-    public static Langue fromIdentifiant(int identifiant) {
-        for (Langue langue : values()) {
+    public static LangueEnum fromIdentifiant(int identifiant) {
+        for (LangueEnum langue : values()) {
             if (langue.identifiant == identifiant) {
                 return langue;
             }

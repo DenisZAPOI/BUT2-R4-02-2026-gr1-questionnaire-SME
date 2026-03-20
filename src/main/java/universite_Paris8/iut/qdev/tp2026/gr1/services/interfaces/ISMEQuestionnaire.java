@@ -1,4 +1,4 @@
-package universite_Paris8.iut.qdev.tp2026.gr1.services.interfaces.IServiceQuestionnaire;
+package universite_Paris8.iut.qdev.tp2026.gr1.services.interfaces;
 
 import universite_Paris8.iut.qdev.tp2026.gr1.commons.dtos.QuestionDTO;
 import universite_Paris8.iut.qdev.tp2026.gr1.commons.dtos.QuestionnaireDTO;
@@ -20,7 +20,7 @@ public interface ISMEQuestionnaire {
      * @throws ListEmptyException      si la liste récupérée est vide
      * @throws ListNotCreatedException si la liste n'a pas pu être construite
      */
-    List<QuestionnaireDTO> fournirListeQuestionnaires()
+    List<QuestionnaireDTO> fournirListeQuestionnaires(String cheminFichier)
             throws ListEmptyException, ListNotCreatedException;
 
     /**
