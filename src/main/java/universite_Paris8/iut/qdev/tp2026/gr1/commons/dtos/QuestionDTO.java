@@ -15,6 +15,7 @@ public class QuestionDTO {
     private ThemeQuestionDTO theme;
     private String explication;
     private String langue;
+    private String reference;
 
     // ── Constructeurs ────────────────────────────────────────────────────────
 
@@ -22,7 +23,7 @@ public class QuestionDTO {
 
     public QuestionDTO(int idQuestionnaire, int idQuestion, String intitule,
                        String bonneReponse, int valeur, ThemeQuestionDTO theme,
-                       String explication, String langue) {
+                       String explication, String langue, String reference) {
         this.idQuestionnaire = idQuestionnaire;
         this.idQuestion      = idQuestion;
         this.intitule        = intitule;
@@ -31,6 +32,7 @@ public class QuestionDTO {
         this.theme           = theme;
         this.explication     = explication;
         this.langue          = langue;
+        this.reference       = reference;
     }
 
     // ── Getters & Setters ────────────────────────────────────────────────────
@@ -59,6 +61,9 @@ public class QuestionDTO {
     public String getLangue() { return langue; }
     public void setLangue(String langue) { this.langue = langue; }
 
+    public String getReference() { return reference; }
+    public void setReference(String reference) { this.reference = reference; }
+
     // ── toString ─────────────────────────────────────────────────────────────
 
     @Override
@@ -72,6 +77,7 @@ public class QuestionDTO {
                 ", theme=" + theme +
                 ", explication='" + explication + '\'' +
                 ", langue='" + langue + '\'' +
+                ", reference='" + reference + '\'' +
                 '}';
     }
 
