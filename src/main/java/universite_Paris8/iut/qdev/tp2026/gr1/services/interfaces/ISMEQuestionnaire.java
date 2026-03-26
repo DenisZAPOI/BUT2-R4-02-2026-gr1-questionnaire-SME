@@ -16,6 +16,7 @@ public interface ISMEQuestionnaire {
     /**
      * Fournit la liste de tous les questionnaires disponibles.
      *
+     * @param cheminFichier le chemin vers le fichier CSV à charger
      * @return une liste de {@link QuestionnaireDTO} non vide
      * @throws ListEmptyException      si la liste récupérée est vide
      * @throws ListNotCreatedException si la liste n'a pas pu être construite
