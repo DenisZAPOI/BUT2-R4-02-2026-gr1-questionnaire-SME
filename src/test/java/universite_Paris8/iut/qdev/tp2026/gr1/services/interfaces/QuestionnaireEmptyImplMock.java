@@ -1,8 +1,7 @@
-package universite_Paris8.iut.qdev.tp2026.gr1;
+package universite_Paris8.iut.qdev.tp2026.gr1.services.interfaces;
 
 import universite_Paris8.iut.qdev.tp2026.gr1.commons.dtos.QuestionDTO;
 import universite_Paris8.iut.qdev.tp2026.gr1.commons.dtos.QuestionnaireDTO;
-import universite_Paris8.iut.qdev.tp2026.gr1.services.interfaces.ISMEQuestionnaire;
 import universite_Paris8.iut.qdev.tp2026.gr1.utils.exceptions.*;
 
 import java.util.ArrayList;
