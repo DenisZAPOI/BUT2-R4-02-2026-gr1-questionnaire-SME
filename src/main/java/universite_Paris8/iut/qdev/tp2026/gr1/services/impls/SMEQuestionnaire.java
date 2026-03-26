@@ -28,6 +28,10 @@ public class SMEQuestionnaire implements ISMEQuestionnaire {
     // Liste mise en cache après le premier chargement
     private List<QuestionnaireDTO> listeQuestionnaires = null;
 
+    public List<QuestionnaireDTO> getListeQuestionnaires(){
+        return listeQuestionnaires;
+    }
+
     /**
      * Fournit la liste de tous les questionnaires disponibles.
      * Si la liste a déjà été chargée, elle est renvoyée directement.
