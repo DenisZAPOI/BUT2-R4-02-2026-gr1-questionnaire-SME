@@ -11,26 +11,28 @@ public class QuestionDTO {
     private int idQuestion;
     private String intitule;
     private String bonneReponse;
-    private int valeur;
+    private int difficulte;
     private ThemeQuestionDTO theme;
     private String explication;
     private String langue;
+    private String reference;
 
     // ── Constructeurs ────────────────────────────────────────────────────────
 
     public QuestionDTO() {}
 
     public QuestionDTO(int idQuestionnaire, int idQuestion, String intitule,
-                       String bonneReponse, int valeur, ThemeQuestionDTO theme,
-                       String explication, String langue) {
+                       String bonneReponse, int difficulte, ThemeQuestionDTO theme,
+                       String explication, String langue, String reference) {
         this.idQuestionnaire = idQuestionnaire;
         this.idQuestion      = idQuestion;
         this.intitule        = intitule;
         this.bonneReponse    = bonneReponse;
-        this.valeur          = valeur;
+        this.difficulte      = difficulte;
         this.theme           = theme;
         this.explication     = explication;
         this.langue          = langue;
+        this.reference       = reference;
     }
 
     // ── Getters & Setters ────────────────────────────────────────────────────
@@ -47,8 +49,8 @@ public class QuestionDTO {
     public String getBonneReponse() { return bonneReponse; }
     public void setBonneReponse(String bonneReponse) { this.bonneReponse = bonneReponse; }
 
-    public int getValeur() { return valeur; }
-    public void setValeur(int valeur) { this.valeur = valeur; }
+    public int getValeur() { return difficulte; }
+    public void setValeur(int difficulte) { this.difficulte = difficulte; }
 
     public ThemeQuestionDTO getTheme() { return theme; }
     public void setTheme(ThemeQuestionDTO theme) { this.theme = theme; }
@@ -59,6 +61,9 @@ public class QuestionDTO {
     public String getLangue() { return langue; }
     public void setLangue(String langue) { this.langue = langue; }
 
+    public String getReference() { return reference; }
+    public void setReference(String reference) { this.reference = reference; }
+
     // ── toString ─────────────────────────────────────────────────────────────
 
     @Override
@@ -68,10 +73,11 @@ public class QuestionDTO {
                 ", idQuestion=" + idQuestion +
                 ", intitule='" + intitule + '\'' +
                 ", bonneReponse='" + bonneReponse + '\'' +
-                ", valeur=" + valeur +
+                ", difficulte=" + difficulte +
                 ", theme=" + theme +
                 ", explication='" + explication + '\'' +
                 ", langue='" + langue + '\'' +
+                ", reference='" + reference + '\'' +
                 '}';
     }
 
